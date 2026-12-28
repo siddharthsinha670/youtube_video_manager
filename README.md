@@ -63,8 +63,8 @@ Both versions support full **CRUD** (Create, Read, Update, Delete) operations vi
 Clone the repository and navigate into the project folder:
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone <https://github.com/siddharthsinha670/youtube_video_manager>
+cd <youtube_video_manager>
 ```
 
 ### Run v1 (JSON File Storage)
